@@ -1,3 +1,28 @@
+# [1.1.0](https://github.com/Jaganath-MSJ/CalendarSimple-Native/compare/v1.0.0...v1.1.0) (2026-11-30)
+
+### Bug Fixes
+
+- address the PR [#20](https://github.com/Jaganath-MSJ/CalendarSimple-Native/issues/20) review: Gregorian dates, Schedule range and scrolling, focus and keys ([e38b89c](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/e38b89c6074cc55e6074aee1a2b39379c8c7fa9d))
+- **gestures:** make gestures work from the published package ([e75ac9a](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/e75ac9a4891fa61fc2d6220a23991788ee6e6306))
+- **i18n:** show the locale's month and year order on iOS Hermes ([074db88](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/074db88243035ad8a36a83f84b9609857131ca23))
+- **recurrence:** never re-expand occurrences; reject weekly BYMONTHDAY ([a935af4](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/a935af4c992e70a463411de8e630041fb8ab2875))
+- **web:** let the calendar fit its parent so views scroll ([b55bafc](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/b55bafc917d52255cc79c38a87c01f226e1a3a84))
+- **web:** stop BackHandler and native-driver warnings ([8eba785](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/8eba78508d91b5f518fdccbf92dca0ac829c158a))
+
+### Features
+
+- add keyboard navigation on web ([a80a628](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/a80a6288d904d49b805b2b6e63f1456c569100f8))
+- add moreEventsOn, weekNumber and testId; fix grid all-day moves, pinch and title order ([ffdb107](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/ffdb10759ca824fd4f6e9feb36a12fea68549772))
+- add recurring events ([bca188f](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/bca188f1f9eed51fe749a25b2c49b011a22ef899))
+- drag all-day events, move events with keys, take customDays 1–7 ([646d420](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/646d420c136fb92aaff6cbb2e4c34ad8c6b6b0de))
+- **gestures:** drag event edges to resize ([b6f8356](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/b6f835631ff4190248a5cc9805923e3d5d9064db))
+- **gestures:** drag events to move them ([d4beac5](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/d4beac52d5ce6c01a5b3b38ec21afd283b01c5d3))
+- **gestures:** haptic feedback hook ([196e0ed](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/196e0edfbc4053caa1d5bc786b0d41ed1e880e84))
+- **gestures:** pinch to zoom the hour height ([fe87c31](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/fe87c317da2c5223e854c357db64832f2ace74b2))
+- **i18n:** let apps set month and weekday names ([073de00](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/073de00c8dba0621a3491cb0b0373d8abcb6a87b))
+- **schedule:** list every event, as calendar-simple ([ee03b85](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/ee03b854d4746bb5242686210f3efa70e2cb572f))
+- **types:** take the event type only from the type argument ([d47b7e7](https://github.com/Jaganath-MSJ/CalendarSimple-Native/commit/d47b7e7e8487019919e7cdadd6bd7c80dbd466c0))
+
 # 1.0.0 (2026-10-26)
 
 ### Bug Fixes
